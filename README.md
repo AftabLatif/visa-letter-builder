@@ -1,6 +1,6 @@
 # Visa Letter Builder
 
-Free visa cover letter and itinerary generator by [SA Travel](https://aftablatif.cv).
+Free visa cover letter and itinerary generator by [SA Travel & Visa Consultancy](https://aftablatif.cv).
 
 ## Use the tool
 
@@ -17,7 +17,7 @@ Open `index.html` in this repository, or use the GitHub Pages site for this repo
 
 The form deliberately does **not** ask for a passport number, CNIC number, bank login or card details. Add sensitive details only to official embassy or visa centre forms.
 
-## Contact SA Travel
+## Contact SA Travel & Visa Consultancy
 
 - Website: https://aftablatif.cv
 - WhatsApp: [+92 321 8084550](https://wa.me/923218084550)
